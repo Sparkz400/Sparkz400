@@ -9,7 +9,7 @@ My work focuses on connecting industrial systems with practical software solutio
 ## Featured Projects
 
 ### [TIA MCP](https://github.com/Sparkz400/TIA_MCP)
-**AI-assisted engineering workflows for Siemens TIA Portal**
+**Engineering workflows for Siemens TIA Portal**
 
 A Windows-based Model Context Protocol (MCP) server for working with offline Siemens TIA Portal projects. Designed around project inspection, change previews, recoverable modifications, and engineering verification.
 
@@ -50,7 +50,7 @@ Software Architecture · Test Automation · CI/CD · Technical Documentation
 
 ## What Interests Me
 
-I'm particularly interested in bridging traditional industrial automation with modern software engineering, developer tooling, and AI-assisted engineering workflows.
+I'm particularly interested in bridging traditional industrial automation with modern software engineering and developer tooling.
 
 I enjoy exploring complex technical problems and turning ideas into usable tools.
 
